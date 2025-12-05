@@ -1,0 +1,122 @@
+2025-12-03 22:13:19,267 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:13:19,845 - INFO - Created hist & line for Rank
+2025-12-03 22:13:20,185 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 22:13:20,547 - INFO - Created hist & line for  Date
+2025-12-03 22:13:20,874 - INFO - Created violin & box for Rank
+2025-12-03 22:13:21,184 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 22:13:21,506 - INFO - Created violin & box for  Date
+2025-12-03 22:13:21,675 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 22:13:21,841 - INFO - Created scatter Rank vs  Date
+2025-12-03 22:13:22,014 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 22:13:22,020 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 22:13:22,051 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 22:52:17,427 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:52:19,042 - INFO - Created hist & line for Rank
+2025-12-03 22:52:20,031 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 22:52:21,186 - INFO - Created hist & line for  Date
+2025-12-03 22:52:22,220 - INFO - Created violin & box for Rank
+2025-12-03 22:52:23,258 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 22:52:24,310 - INFO - Created violin & box for  Date
+2025-12-03 22:52:24,817 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 22:52:25,231 - INFO - Created scatter Rank vs  Date
+2025-12-03 22:52:25,728 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 22:52:25,742 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 22:52:25,842 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 22:56:12,150 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:56:39,604 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:57:36,067 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:57:37,336 - INFO - Created hist & line for Rank
+2025-12-03 22:57:37,596 - INFO - Created hist & line for Rank
+2025-12-03 22:57:37,900 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 22:57:38,462 - INFO - Created violin & box for Rank
+2025-12-03 22:57:39,008 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 22:57:39,525 - INFO - Created violin & box for  Date
+2025-12-03 22:57:39,793 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 22:57:40,082 - INFO - Created scatter Rank vs  Date
+2025-12-03 22:57:40,359 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 22:57:40,370 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 22:57:40,434 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 22:59:32,954 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 22:59:35,935 - INFO - Created hist & line for Rank
+2025-12-03 22:59:36,535 - INFO - Created hist & line for Rank
+2025-12-03 22:59:37,146 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 22:59:38,216 - INFO - Created violin & box for Rank
+2025-12-03 22:59:40,337 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 22:59:42,405 - INFO - Created violin & box for  Date
+2025-12-03 22:59:43,263 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 22:59:44,428 - INFO - Created scatter Rank vs  Date
+2025-12-03 22:59:46,154 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 22:59:46,193 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 22:59:46,423 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:02:58,251 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:02:59,584 - INFO - Created hist & line for Rank
+2025-12-03 23:03:00,129 - INFO - Created hist & line for Rank
+2025-12-03 23:03:00,495 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:03:01,552 - INFO - Created violin & box for Rank
+2025-12-03 23:03:02,271 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:03:03,773 - INFO - Created violin & box for  Date
+2025-12-03 23:03:04,299 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:03:05,281 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:03:06,213 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:03:06,232 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:03:06,332 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:03:54,416 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:03:55,627 - INFO - Created hist & line for Rank
+2025-12-03 23:03:55,969 - INFO - Created hist & line for Rank
+2025-12-03 23:03:56,422 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:03:57,200 - INFO - Created violin & box for Rank
+2025-12-03 23:03:57,847 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:03:58,581 - INFO - Created violin & box for  Date
+2025-12-03 23:03:58,874 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:03:59,274 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:03:59,585 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:03:59,595 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:03:59,643 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:05:53,893 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:05:55,270 - INFO - Created hist & line for Rank
+2025-12-03 23:05:55,645 - INFO - Created hist & line for Rank
+2025-12-03 23:05:56,135 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:05:56,816 - INFO - Created violin & box for Rank
+2025-12-03 23:05:57,408 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:05:58,182 - INFO - Created violin & box for  Date
+2025-12-03 23:05:58,506 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:05:58,783 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:05:59,205 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:05:59,216 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:05:59,301 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:06:44,538 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:06:45,850 - INFO - Created hist & line for Rank
+2025-12-03 23:06:46,123 - INFO - Created hist & line for Rank
+2025-12-03 23:06:46,425 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:06:46,953 - INFO - Created violin & box for Rank
+2025-12-03 23:06:47,428 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:06:47,960 - INFO - Created violin & box for  Date
+2025-12-03 23:06:48,204 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:06:48,477 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:06:48,772 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:06:48,782 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:06:48,825 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:09:03,553 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:09:04,732 - INFO - Created hist & line for Rank
+2025-12-03 23:09:05,144 - INFO - Created hist & line for Rank
+2025-12-03 23:09:05,917 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:09:06,773 - INFO - Created violin & box for Rank
+2025-12-03 23:09:07,779 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:09:08,675 - INFO - Created violin & box for  Date
+2025-12-03 23:09:09,268 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:09:09,909 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:09:10,419 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:09:10,425 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:09:10,433 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
+2025-12-03 23:13:25,663 - INFO - Loaded CSV: Input/ariaofsorrow.csv (rows=50)
+2025-12-03 23:13:27,135 - INFO - Created hist & line for Rank
+2025-12-03 23:13:27,650 - INFO - Created hist & line for Rank
+2025-12-03 23:13:28,068 - INFO - Created hist & line for  Time In Minutes 
+2025-12-03 23:13:28,875 - INFO - Created violin & box for Rank
+2025-12-03 23:13:29,688 - INFO - Created violin & box for  Time In Minutes 
+2025-12-03 23:13:30,434 - INFO - Created violin & box for  Date
+2025-12-03 23:13:30,823 - INFO - Created scatter Rank vs  Time In Minutes 
+2025-12-03 23:13:31,185 - INFO - Created scatter Rank vs  Date
+2025-12-03 23:13:31,545 - INFO - Created scatter  Time In Minutes  vs  Date
+2025-12-03 23:13:31,548 - INFO - Loaded PKL via pandas.read_pickle: rows={len(df)}
+2025-12-03 23:13:31,552 - INFO - Exported PKL DataFrame to {csv_out} and {pkl_out}
